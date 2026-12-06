@@ -1,0 +1,6 @@
+{
+  "versionCode": 15,
+  "versionName": "0.4.0",
+  "notes": "新增待办子项：每条待办行尾的 + 可以继续加子条目，父项显示子项完成进度，可折叠。删除父项时子项一起进回收站，恢复时一起恢复。新增应用内检查更新。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling.apk"
+}
