@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.2",
-  "notes": "新增自动更新：悬浮条开着时，后台每 2 小时检查一次新版本，发现更新直接发通知，点通知就能下载，不用自己点检查。首次使用请允许 Inkling 发送通知。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.2.apk"
+  "versionCode": 18,
+  "versionName": "0.4.3",
+  "notes": "自动更新：悬浮条开着时，后台定时检查新版本，发现更新直接发通知，点通知就能下载，不用自己点检查。首次使用请允许 Inkling 发送通知。更新检查增加国内加速线路。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.3.apk"
 }
