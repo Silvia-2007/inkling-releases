@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "0.4.1",
-  "notes": "修复：悬浮窗的转换、删除按钮和行尾的 + 重叠。悬浮窗内改为长按一条待办或灵感，再选择转换或删除；主界面里有子项的待办不再显示左滑按钮，也不能转成灵感。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.1.apk"
+  "versionCode": 17,
+  "versionName": "0.4.2",
+  "notes": "新增自动更新：悬浮条开着时，后台每 2 小时检查一次新版本，发现更新直接发通知，点通知就能下载，不用自己点检查。首次使用请允许 Inkling 发送通知。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.2.apk"
 }
