@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.4.0",
-  "notes": "新增待办子项：每条待办行尾的 + 可以继续加子条目，父项显示子项完成进度，可折叠。删除父项时子项一起进回收站，恢复时一起恢复。新增应用内检查更新。",
+  "versionCode": 16,
+  "versionName": "0.4.1",
+  "notes": "修复：悬浮窗的转换、删除按钮和行尾的 + 重叠。悬浮窗内改为长按一条待办或灵感，再选择转换或删除；主界面里有子项的待办不再显示左滑按钮，也不能转成灵感。",
   "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling.apk"
 }
