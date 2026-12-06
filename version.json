@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.4.4",
-  "notes": "修复息屏再亮屏后悬浮条消失：现在会自动检测并重新挂回悬浮条，屏幕亮起时也会检查一次；主界面底部新增「保活」，可查看华为/荣耀、小米、OPPO/vivo 的后台设置方法。同时加固了语音、窗口和更新检查，减少闪退；长按主界面版本号可以查看最近的崩溃日志。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.4.apk"
+  "versionCode": 20,
+  "versionName": "0.4.5",
+  "notes": "新增拖动排序与置顶：在悬浮窗或主界面长按一条灵感 / 待办，直接上下拖动就能调整顺序，松手后记住；长按不移动则弹出「置顶 / 取消置顶」「转换」「删除」面板。置顶的条目会固定在最上面，已完成的待办固定在下面，两者不参与拖动。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.5.apk"
 }
