@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.7",
-  "notes": "新增「日志」：主界面底部点「日志」可以查看运行记录、崩溃堆栈和设备信息，支持一键复制或分享，方便反馈问题。崩溃记录改为追加保存，不再只留最后一次。保活增强：加入定时闹钟、JobScheduler 和开机 / 应用更新广播，服务被系统清掉后会尝试重新拉起；重新打开应用时也会自动补回悬浮条。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.7.apk"
+  "versionCode": 23,
+  "versionName": "0.4.8",
+  "notes": "修复华为 / 鸿蒙系统上点「添加子项」或切换待办时闪退的问题：重建列表前先安全地摘掉焦点，避免系统恢复焦点时崩溃。保存改为立即写盘，切换页签时也会先保存灵感内容，崩溃时不再丢失刚写好的内容。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.8.apk"
 }
