@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.8",
-  "notes": "修复华为 / 鸿蒙系统上点「添加子项」或切换待办时闪退的问题：重建列表前先安全地摘掉焦点，避免系统恢复焦点时崩溃。保存改为立即写盘，切换页签时也会先保存灵感内容，崩溃时不再丢失刚写好的内容。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.8.apk"
+  "versionCode": 24,
+  "versionName": "0.4.9",
+  "notes": "检查更新提速：三个更新源改为同时请求，谁先返回用谁，不再卡在最慢的 GitHub 直连上；总等待上限约 6 秒，连接超时也从 8 秒缩短到 4 秒。最近查到过新版本会直接弹出，不用重新等网络。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.4.9.apk"
 }
