@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "0.5.6",
-  "notes": "同步认证排查：先用 WebDAV 根目录单独验证账号密码，再读取文件；兼容部分服务器对“文件还不存在”也返回 401 的情况，首次同步会自动创建文件。401 时会显示服务器返回的具体原因，便于定位是账号、密码还是权限问题。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.6.apk"
+  "versionCode": 32,
+  "versionName": "0.5.7",
+  "notes": "更新下载更可靠：点“去下载”前会先实测 raw、jsDelivr、ghproxy 三个下载源，挑一个真的有安装包的地址再打开浏览器，避免进度条一直停在 0。下载地址也改为版本化的 raw 文件。",
+  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.5.7.apk"
 }
