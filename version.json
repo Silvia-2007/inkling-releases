@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "0.5.2",
-  "notes": "同步设置里的密码框右侧增加眼睛图标，点一下可以显示密码检查是否输对，再点一下重新隐藏。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.2.apk"
+  "versionCode": 28,
+  "versionName": "0.5.3",
+  "notes": "更新检查更可靠：任一源一旦发现比当前版本新就直接采用，并多等 3 秒避免 jsDelivr 旧缓存漏掉新版本。同步「测试连接」改为显示详细结果和当前账号（打码），能区分账号密码错误、服务器地址错误和文件路径问题；对 OPTIONS 不友好的服务器补做一次 GET 验证。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.3.apk"
 }
