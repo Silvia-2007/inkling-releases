@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "0.5.1",
-  "notes": "待办支持拖动改变父项：拖到另一条顶层待办的中部停住，松手就变成它的子项，并高亮提示；长按菜单新增「移到顶层」。修复连续编辑第二条待办时光标和键盘不出现的问题。新建待办和子项默认排在最上面。悬浮窗头部新增眼睛图标，可切换截屏时是否隐藏本窗口。同步设置里新增「测试连接」，并自动去掉密码首尾空格。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.1.apk"
+  "versionCode": 27,
+  "versionName": "0.5.2",
+  "notes": "同步设置里的密码框右侧增加眼睛图标，点一下可以显示密码检查是否输对，再点一下重新隐藏。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.2.apk"
 }
