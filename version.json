@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "0.5.4",
-  "notes": "更新检查新增 GitHub API 源，绕过 raw.githubusercontent.com 的 CDN 缓存，发布新版本后可以立刻检测到，不用等缓存过期。原有 raw、ghproxy、jsDelivr 仍会同时请求，哪个先返回用哪个。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.4.apk"
+  "versionCode": 30,
+  "versionName": "0.5.5",
+  "notes": "修复坚果云同步一直提示 401：账号和密码会自动清除复制、中文输入法带进来的不可见字符，并把全角字符转成半角。这些字符肉眼看不见，但会让 WebDAV 认证直接失败。账号提示也改为支持手机号注册的账号。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.5.apk"
 }
