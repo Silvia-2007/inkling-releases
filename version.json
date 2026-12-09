@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "0.5.5",
-  "notes": "修复坚果云同步一直提示 401：账号和密码会自动清除复制、中文输入法带进来的不可见字符，并把全角字符转成半角。这些字符肉眼看不见，但会让 WebDAV 认证直接失败。账号提示也改为支持手机号注册的账号。",
-  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.5.apk"
+  "versionCode": 31,
+  "versionName": "0.5.6",
+  "notes": "同步认证排查：先用 WebDAV 根目录单独验证账号密码，再读取文件；兼容部分服务器对“文件还不存在”也返回 401 的情况，首次同步会自动创建文件。401 时会显示服务器返回的具体原因，便于定位是账号、密码还是权限问题。",
+  "url": "https://cdn.jsdelivr.net/gh/Silvia-2007/inkling-releases@main/inkling-0.5.6.apk"
 }
