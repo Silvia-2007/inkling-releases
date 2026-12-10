@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "0.5.9",
-  "notes": "拖动改父项支持任意层级：现在可以把一条待办拖到任意一条（包括子项）的中部，成为它的子项，不再只能挂到顶层。不能拖到自己的子孙下面，置顶和已完成仍作为固定块。同步的 WebDAV 路径错误提示补充了 Gitee 切换指引。",
-  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.5.9.apk"
+  "versionCode": 35,
+  "versionName": "0.6.0",
+  "notes": "Gitee 同步大幅简化：只需要粘贴私人令牌，应用会自动识别你的账号、自动创建私有仓库 inkling-notes，并自动识别默认分支，不用再填仓库名。同步密码框改用普通键盘掩码，可以长按粘贴，也不会再唤起系统的安全键盘。拖动改父项支持任意层级。更新下载优先 ghproxy、其次 jsDelivr、最后 raw，并且会真实读取一小段数据来探测，减少下载失败。",
+  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.6.0.apk"
 }
