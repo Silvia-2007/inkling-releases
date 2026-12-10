@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "0.6.0",
-  "notes": "Gitee 同步大幅简化：只需要粘贴私人令牌，应用会自动识别你的账号、自动创建私有仓库 inkling-notes，并自动识别默认分支，不用再填仓库名。同步密码框改用普通键盘掩码，可以长按粘贴，也不会再唤起系统的安全键盘。拖动改父项支持任意层级。更新下载优先 ghproxy、其次 jsDelivr、最后 raw，并且会真实读取一小段数据来探测，减少下载失败。",
-  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.6.0.apk"
+  "versionCode": 36,
+  "versionName": "0.6.1",
+  "notes": "修复 Gitee 首次同步提示“云端文件格式异常”：空仓库、空响应或目录列表都按“文件还不存在”处理，会自动创建同步文件。若仍遇到格式问题，弹窗会显示服务器返回的内容片段，方便定位。",
+  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.6.1.apk"
 }
