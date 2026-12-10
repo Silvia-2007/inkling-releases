@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "0.5.8",
-  "notes": "同步新增 Gitee 私有仓库方案：国内直连，不需要 WebDAV。在 Gitee 建一个私有仓库、生成私人令牌，填到应用里即可多设备同步；应用会自动创建并更新同步文件。原来的 WebDAV 仍保留，可在同步设置里切换。",
-  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.5.8.apk"
+  "versionCode": 34,
+  "versionName": "0.5.9",
+  "notes": "拖动改父项支持任意层级：现在可以把一条待办拖到任意一条（包括子项）的中部，成为它的子项，不再只能挂到顶层。不能拖到自己的子孙下面，置顶和已完成仍作为固定块。同步的 WebDAV 路径错误提示补充了 Gitee 切换指引。",
+  "url": "https://raw.githubusercontent.com/Silvia-2007/inkling-releases/main/inkling-0.5.9.apk"
 }
